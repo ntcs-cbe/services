@@ -4,10 +4,12 @@ import MobileSection from './mobile/MobileSection';
 import LaptopTransition from './laptop/LaptopTransition';
 import LaptopSection from './laptop/LaptopSection';
 import FeaturesSection from './features/FeaturesSection';
+import GallerySection from './gallery/GallerySection';
 import ReviewsSection from './reviews/ReviewsSection';
 import Faq from './faq/Faq';
 import ContactSection from './contact/ContactSection';
 import FooterSection from './footer/FooterSection';
+import ActionBar from './actionbar/ActionBar';
 import SmoothScroll from './SmoothScroll';
 import s from './home.module.css';
 
@@ -23,11 +25,13 @@ export default function Home() {
         <LaptopTransition />
         <LaptopSection />
         <FeaturesSection />
+        <GallerySection />
         <ReviewsSection />
         <Faq />
         <ContactSection />
       </main>
       <FooterSection />
+      <ActionBar />
     </div>
   );
 }

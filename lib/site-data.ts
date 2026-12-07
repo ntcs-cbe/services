@@ -97,19 +97,19 @@ export const LAPTOP_GROUPS = [
 
 /** Starting prices in rupees, as given by the owner. Keys match the repair names above. */
 export const MOBILE_PRICES: Record<string, { label?: string; from: number }[]> = {
-  'Back panel': [{ from: 300 }],
-  'Battery replacement': [{ from: 900 }],
-  'CC board': [{ from: 350 }],
-  'CC pin': [{ from: 150 }],
-  'Display replacement': [{ label: 'LCD', from: 699 }, { label: 'LED', from: 3500 }],
-  'IC repair': [{ from: 1000 }],
-  'Power & volume button': [{ from: 100 }],
+  'Back panel': [{ from: 299 }],
+  'Battery replacement': [{ from: 899 }],
+  'CC board': [{ from: 349 }],
+  'CC pin': [{ from: 149 }],
+  'Display replacement': [{ label: 'LCD', from: 699 }, { label: 'LED', from: 3499 }],
+  'IC repair': [{ from: 999 }],
+  'Power & volume button': [{ from: 99 }],
 };
 
 export const LAPTOP_PRICES: Record<string, number> = {
-  'Display Replacements': 1500,
-  'Battery': 1000,
-  'Panel': 1500,
+  'Display Replacements': 1499,
+  'Battery': 999,
+  'Panel': 1499,
   'Keyboard': 999,
   'OS Installation': 599,
   'Microsoft Office': 499,

@@ -3,3 +3,4 @@
 .zoom { will-change: transform; }
 .layer { position: absolute; left: 50%; top: 50%; overflow: hidden; pointer-events: none; z-index: 1; font-size: 16px; line-height: 1.5; text-align: left; }
 @media (prefers-reduced-motion: reduce) { .root { display: none; } }
+@media (max-width: 760px) { .root { display: none; } }

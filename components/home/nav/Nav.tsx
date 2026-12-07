@@ -28,12 +28,12 @@ export default function Nav() {
     <header className={`${s.bar} ${hanken.variable}`} data-hidden={hidden && !open}>
       <nav className={s.inner} aria-label="Primary">
         <ul className={s.left}>
-          {NAV_LINKS.slice(0, 2).map((l) => (<li key={l.href}><a href={l.href}>{l.label}</a></li>))}
+          {NAV_LINKS.slice(0, 3).map((l) => (<li key={l.href}><a href={l.href}>{l.label}</a></li>))}
         </ul>
         <a className={s.logo} href="#top"><Image className={s.mark} src="/logo.png" alt="" width={40} height={40} priority />{BRAND}</a>
         <div className={s.right}>
           <ul className={s.rlinks}>
-            {NAV_LINKS.slice(2).map((l) => (<li key={l.href}><a href={l.href}>{l.label}</a></li>))}
+            {NAV_LINKS.slice(3).map((l) => (<li key={l.href}><a href={l.href}>{l.label}</a></li>))}
           </ul>
           <a className={s.call} href={PHONE_HREF}><Phone size={16} aria-hidden="true" /><span>{PHONE_DISPLAY}</span></a>
         </div>

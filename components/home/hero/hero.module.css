@@ -11,7 +11,7 @@
 .link span { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .3s; padding-bottom: 2px; } .link:hover span { background-size: 100% 1.5px; }
 .devices { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; align-items: flex-end; justify-content: center; }
 .lap { transform: translateY(8%); } .pho { margin-left: -5vh; transform: translateY(14%); position: relative; z-index: 1; }
-.rating { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--mute); }
+.rating { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font-size: 13px; color: var(--mute); }
 @media (max-width: 900px) { .lap { display: none; } .pho { margin: 0; } }
 @media (prefers-reduced-motion: no-preference) {
   .copy > * { animation: in .9s cubic-bezier(.22,1,.36,1) both; } .lead { animation-delay: .08s; } .ctas { animation-delay: .16s; }

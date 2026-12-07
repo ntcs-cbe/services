@@ -21,7 +21,7 @@ export default function LaptopTransition() {
     gsap.registerPlugin(ScrollTrigger);
     const mm = gsap.matchMedia();
 
-    mm.add('(prefers-reduced-motion: no-preference)', () => {
+    mm.add('(min-width: 761px) and (prefers-reduced-motion: no-preference)', () => {
       const q = (sel: string) => el.querySelector<HTMLElement>(sel)!;
       const zoom = q('[data-zoom]'), lid = q('[data-lid]'), screen = q('[data-screen]'), layer = q('[data-layer]');
       const next = document.getElementById('laptop');

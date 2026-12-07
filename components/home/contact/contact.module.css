@@ -44,3 +44,4 @@
 .bAreas li { padding: 9px 16px; border-radius: 99px; background: #fff; font-size: 15px; font-weight: 500; transition: background .2s, color .2s; }
 .bAreas li:hover { background: #17181a; color: #fff; }
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+.link, .bigPhone { display: inline-flex; align-items: center; min-height: 44px; }

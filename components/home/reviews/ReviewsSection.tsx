@@ -32,7 +32,7 @@ function Card({ r, i, cls = '' }: { r: (typeof R)[number]; i: number; cls?: stri
         <div className={s.gWho}><b>{r.name}</b><span>{r.place}</span></div>
         <G size={22} />
       </header>
-      <div className={s.gMeta}><Mini /> <span>{r.when}</span></div>
+      <div className={s.gMeta}><Mini /></div>
       <p>{r.text}</p>
       <footer className={s.gTag}><span>{r.device}</span><span>{r.issue}</span></footer>
     </article>

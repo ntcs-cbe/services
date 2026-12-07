@@ -1,0 +1,9 @@
+.bar { display: none; }
+@media (max-width: 760px) {
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #17181a; font-family: var(--h-font), system-ui, sans-serif; transform: translateY(100%); visibility: hidden; transition: transform .3s var(--ease), visibility .3s; }
+  .bar[data-show='true'] { transform: none; visibility: visible; }
+  .bar a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border-radius: 99px; font-weight: 600; }
+  .call { background: #e11d2e; color: #fff; }
+  .dir { background: #fff; color: #17181a; }
+}
+@media (prefers-reduced-motion: reduce) { .bar { transition: none; } }
