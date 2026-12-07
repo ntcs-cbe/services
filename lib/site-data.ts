@@ -9,7 +9,7 @@ export const PHONE_DISPLAY = '+91 90422 55557';
 export const PHONE_HREF = 'tel:+919042255557';
 export const PHONE2_DISPLAY = '+91 90802 55557';
 export const PHONE2_HREF = 'tel:+919080255557';
-export const ADDRESS = '1st Floor, SRK Complex, near IndusInd Bank, opp. Singanallur Bus Stand, Coimbatore 641015';
+export const ADDRESS = 'No. 25, 1st Floor, SRK Complex, Kamarajar Road, near IndusInd Bank, opp. Singanallur Bus Stand, Coimbatore 641015';
 export const MAPS_HREF = 'https://maps.app.goo.gl/QYdfg2LDWABD1ixV9';
 export const COORDS = { lat: 11.00151, lng: 77.0288831 };
 export const MAP_EMBED = `https://www.google.com/maps?q=${COORDS.lat},${COORDS.lng}&z=17&output=embed`;
@@ -73,13 +73,13 @@ export const LAPTOP_BRANDS = [
 
 export const MOBILE_REPAIRS = [
   { code: '01', name: 'Back panel', time: '', note: 'Back panel replacement.' },
-  { code: '02', name: 'Battery replacement', time: '30 min', note: 'Fresh cell, battery health restored, resealed.' },
+  { code: '02', name: 'Battery replacement', time: '20 min', note: 'Fresh cell, battery health restored, resealed.' },
   { code: '03', name: 'Blank screen', time: 'Same day', note: 'Backlight, connector and display power rails traced.' },
   { code: '04', name: 'Camera', time: '45 min', note: 'Rear module, lens glass and autofocus calibration.' },
   { code: '05', name: 'CC board', time: '45 min', note: 'Charging daughterboard for corrosion or mic faults.' },
   { code: '06', name: 'CC pin', time: '45 min', note: 'USB-C and Lightning port micro-soldering.' },
   { code: '07', name: 'Dead phone', time: 'Same day', note: 'Bench power-draw analysis to trace shorted rails.' },
-  { code: '08', name: 'Display replacement', time: '30 min', note: 'Calibrated OEM-grade panel, True Tone transfer.' },
+  { code: '08', name: 'Display replacement', time: '20 min', note: 'Calibrated OEM-grade panel, True Tone transfer.' },
   { code: '09', name: 'Hanging problem', time: 'Same day', note: 'Thermal, storage health and firmware clean-up.' },
   { code: '10', name: 'IC repair', time: '1–2 days', note: 'Component-level BGA rework on key ICs.' },
   { code: '11', name: 'Network issues', time: 'Same day', note: 'RF, antenna flex and SIM tray diagnostics.' },

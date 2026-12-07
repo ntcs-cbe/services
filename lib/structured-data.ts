@@ -8,7 +8,7 @@ export const BUSINESS_NAME = 'New Technology Mobile and Laptop Service Centre';
 export const BUSINESS_COORDINATES = { latitude: 11.00151, longitude: 77.0288831 };
 
 export const BUSINESS_ADDRESS = {
-  streetAddress: '1st Floor, SRK Complex, near IndusInd Bank, opp. Singanallur Bus Stand',
+  streetAddress: 'No. 25, 1st Floor, SRK Complex, Kamarajar Road, near IndusInd Bank, opp. Singanallur Bus Stand',
   addressLocality: 'Singanallur, Coimbatore',
   addressRegion: 'Tamil Nadu',
   postalCode: '641015',
@@ -51,6 +51,7 @@ export const businessJsonLd = {
   logo: `${SITE_URL}/logo.png`,
   image: [`${SITE_URL}/opengraph-image`, `${SITE_URL}/images/hero_bg.jpg`],
   hasMap: MAPS_HREF,
+  paymentAccepted: 'Cash, UPI',
   sameAs: [MAPS_HREF],
   address: { '@type': 'PostalAddress', ...BUSINESS_ADDRESS },
   geo: { '@type': 'GeoCoordinates', ...BUSINESS_COORDINATES },
