@@ -2,7 +2,7 @@ import { FAQ } from './faq-data';
 import { ADDRESS, AREAS, GOOGLE, HOURS, LAPTOP_BRANDS, LAPTOP_GROUPS, MAPS_HREF, MOBILE_BRANDS, MOBILE_REPAIRS, PHONE_DISPLAY, MOBILE_PRICES, LAPTOP_PRICES } from './site-data';
 
 /** Production URL. Set NEXT_PUBLIC_SITE_URL in the host's environment; this default is a placeholder to confirm. */
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://newtechnologyservices.com';
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.newtechnologyservices.com';
 
 export const BUSINESS_NAME = 'New Technology Mobile and Laptop Service Centre';
 export const BUSINESS_COORDINATES = { latitude: 11.00151, longitude: 77.0288831 };
