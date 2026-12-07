@@ -2,14 +2,13 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'NEW TECHNOLOGY Mobile & Laptop Service Centre',
-    short_name: 'NEW TECHNOLOGY',
-    description:
-      'Premier certified mobile phone and laptop repair laboratory in Singanallur, Coimbatore. Express screen replacement, battery repair, MacBook logic board micro-soldering.',
+    name: 'New Technology Mobile and Laptop Service Centre',
+    short_name: 'New Technology',
+    description: 'Mobile phone and laptop repair in Singanallur, Coimbatore.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#090d16',
-    theme_color: '#090d16',
+    background_color: '#ffffff',
+    theme_color: '#e11d2e',
     orientation: 'portrait',
     icons: [
       {

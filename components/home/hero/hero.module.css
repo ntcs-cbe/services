@@ -1,0 +1,28 @@
+.root { z-index: 3; --red: #e11d2e; --ink: #17181a; --mute: #6c6f76;
+  position: relative; overflow: hidden; background: #f4f9f5; color: var(--ink); font-family: var(--h-font), system-ui, sans-serif;
+  min-height: min(100svh, 924px); margin-top: -64px; padding-top: 64px; display: flex; flex-direction: column; align-items: center; }
+.copy { text-align: center; padding: clamp(28px, 7vh, 72px) 20px 0; position: relative; z-index: 2; }
+.h1 { font-size: clamp(34px, 4.6vw, 62px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; }
+.lead { margin-top: 12px; font-size: 19px; color: var(--mute); }
+.ctas { display: flex; justify-content: center; align-items: center; gap: 8px 26px; margin-top: 22px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 24px; border-radius: 999px; background: var(--red); color: #fff; font-weight: 500; transition: transform .2s, background .2s; }
+.btn:hover { background: #bf1523; transform: translateY(-1px); } .btn:active { transform: scale(.97); }
+.link { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--red); font-weight: 500; }
+.link span { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .3s; padding-bottom: 2px; } .link:hover span { background-size: 100% 1.5px; }
+.devices { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; align-items: flex-end; justify-content: center; }
+.lap { transform: translateY(8%); } .pho { margin-left: -5vh; transform: translateY(14%); position: relative; z-index: 1; }
+.rating { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--mute); }
+@media (max-width: 900px) { .lap { display: none; } .pho { margin: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .copy > * { animation: in .9s cubic-bezier(.22,1,.36,1) both; } .lead { animation-delay: .08s; } .ctas { animation-delay: .16s; }
+  .devices { animation: up 1.2s .2s cubic-bezier(.22,1,.36,1) both; }
+  .lap { animation: bob 7s ease-in-out infinite; } .pho { animation: bob 6s -2s ease-in-out infinite; }
+  @keyframes in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes up { from { opacity: 0; transform: translate(-50%, 80px); } to { opacity: 1; transform: translate(-50%, 0); } }
+  @keyframes bob { 50% { translate: 0 -8px; } }
+}
+
+
+
+/* The Mobile section shown on the phone's screen during the scroll transition (motion only; sized and scaled by script) */
+.layer { display: none; position: absolute; left: 50%; top: 50%; overflow: hidden; pointer-events: none; z-index: 1; font-size: 16px; line-height: 1.5; text-align: left; }

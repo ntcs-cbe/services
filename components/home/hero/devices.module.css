@@ -1,0 +1,25 @@
+.phone { --r: calc(var(--w) * .16); width: var(--w); aspect-ratio: 9 / 19; flex: none; position: relative;
+  font-size: calc(var(--w) / 20); border-radius: var(--r); padding: calc(var(--w) * .032); background: #121214;
+  box-shadow: inset 0 0 0 calc(var(--w) * .008) #8a8d94, 0 0 0 1.5px #d4d6da, 0 50px 80px -30px rgba(17,17,20,.4), 0 18px 30px -18px rgba(17,17,20,.3); }
+.phone::before, .phone::after { content: ''; position: absolute; width: 3px; border-radius: 2px; background: #b9bcc3; right: -3px; }
+.phone::before { top: 22%; height: 11%; } .phone::after { top: 36%; height: 7%; }
+.pScreen { position: relative; height: 100%; overflow: hidden; border-radius: calc(var(--r) - var(--w) * .032); color: #fff;
+  background: radial-gradient(120% 70% at 20% 0%, rgba(255,255,255,.35), transparent 55%), linear-gradient(165deg, #ff6b70 0%, #e11d2e 50%, #9d0e1b 100%);
+  display: flex; flex-direction: column; align-items: center; padding-top: 22%; }
+.island { position: absolute; top: 2.6%; left: 50%; width: 29%; height: 3.5%; transform: translateX(-50%); border-radius: 99px; background: #000; }
+.pDate { font-size: 1.1em; font-weight: 500; opacity: .85; }
+.pTime { font-size: 5.2em; font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
+.pBar { position: absolute; bottom: 2.4%; left: 50%; width: 34%; height: 1.3%; transform: translateX(-50%); border-radius: 99px; background: rgba(255,255,255,.85); }
+
+.laptop { width: var(--w); flex: none; font-size: calc(var(--w) / 40); }
+.lid { --open: 0deg; aspect-ratio: 16 / 10.2; padding: 2.2% 2.2% 2.6%; border-radius: 3% 3% 0 0 / 4.5% 4.5% 0 0; background: #121214;
+  box-shadow: inset 0 0 0 1.5px #8a8d94; transform-origin: 50% 100%; transform: perspective(2200px) rotateX(var(--open)); }
+.lScreen { position: relative; height: 100%; overflow: hidden; border-radius: 1.2% / 2%;
+  background: radial-gradient(90% 110% at 0% 100%, #e11d2e 0%, rgba(225,29,46,0) 60%), radial-gradient(70% 90% at 100% 0%, #ffd9dc, rgba(255,217,220,0) 65%), #fff; }
+.menubar { position: absolute; inset: 0 0 auto 0; height: 4.5%; background: rgba(255,255,255,.65); }
+.lTitle { position: absolute; left: 7%; top: 14%; font-size: 5.2em; font-weight: 700; letter-spacing: -0.04em; color: #17181a; }
+.base { position: relative; width: 108%; margin: 0 -4%; height: calc(var(--w) * .026); border-radius: 0 0 40% 40% / 0 0 100% 100%;
+  background: linear-gradient(#e9eaed, #c3c5cb); box-shadow: 0 30px 40px -20px rgba(17,17,20,.35); }
+.notch { position: absolute; top: 0; left: 50%; width: 15%; height: 55%; transform: translateX(-50%); border-radius: 0 0 8px 8px; background: #b2b5bc; }
+
+.lock { display: flex; flex-direction: column; align-items: center; }

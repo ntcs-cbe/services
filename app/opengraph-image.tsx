@@ -1,4 +1,8 @@
 import { ImageResponse } from 'next/og';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+const LOGO = `data:image/png;base64,${readFileSync(join(process.cwd(), 'public', 'logo.png')).toString('base64')}`;
 
 export const alt = 'NEW TECHNOLOGY Mobile & Laptop Service Centre - Singanallur, Coimbatore';
 export const size = {
@@ -18,7 +22,7 @@ export default function OpenGraphImage() {
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          background: 'radial-gradient(circle at top right, #1e293b, #090d16 70%)',
+          background: 'radial-gradient(circle at top right, #2a0f13, #0b0b0d 70%)',
           padding: '60px 70px',
           fontFamily: 'sans-serif',
           color: '#ffffff',
@@ -40,22 +44,8 @@ export default function OpenGraphImage() {
               gap: '14px',
             }}
           >
-            <div
-              style={{
-                width: '44px',
-                height: '44px',
-                borderRadius: '12px',
-                background: 'linear-gradient(135deg, #0ea5e9, #38bdf8)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                fontWeight: 900,
-                fontSize: '22px',
-                color: '#ffffff',
-              }}
-            >
-              NT
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={LOGO} width={64} height={64} alt="" />
             <div style={{ display: 'flex', flexDirection: 'column' }}>
               <span
                 style={{
@@ -71,7 +61,7 @@ export default function OpenGraphImage() {
                 style={{
                   fontSize: '12px',
                   letterSpacing: '2px',
-                  color: '#38bdf8',
+                  color: '#ff4d5e',
                   fontWeight: 700,
                 }}
               >
@@ -82,11 +72,11 @@ export default function OpenGraphImage() {
 
           <div
             style={{
-              background: 'rgba(56, 189, 248, 0.12)',
-              border: '1px solid rgba(56, 189, 248, 0.4)',
+              background: 'rgba(225, 29, 46, 0.16)',
+              border: '1px solid rgba(225, 29, 46, 0.55)',
               padding: '10px 22px',
               borderRadius: '999px',
-              color: '#38bdf8',
+              color: '#ff4d5e',
               fontSize: '16px',
               fontWeight: 700,
             }}
@@ -103,12 +93,12 @@ export default function OpenGraphImage() {
               fontWeight: 900,
               lineHeight: 1.15,
               maxWidth: '960px',
-              background: 'linear-gradient(to right, #ffffff, #e2e8f0, #93c5fd)',
+              background: 'linear-gradient(to right, #ffffff, #e8e8ea, #ff9aa4)',
               backgroundClip: 'text',
               color: 'transparent',
             }}
           >
-            Express Mobile &amp; Laptop Care Lab
+            Mobile &amp; Laptop Service Centre
           </div>
           <p
             style={{
@@ -119,7 +109,7 @@ export default function OpenGraphImage() {
               margin: 0,
             }}
           >
-            Certified BGA logic board micro-soldering, 30-minute display &amp; battery replacements, water damage recovery, and OEM spares with warranty.
+            Chip-level repair, display and battery replacement, water damage, software and upgrades. Singanallur, Coimbatore.
           </p>
         </div>
 
@@ -135,21 +125,21 @@ export default function OpenGraphImage() {
         >
           <div style={{ display: 'flex', gap: '32px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ color: '#22c55e', fontSize: '18px', fontWeight: 900 }}>+</span>
+              <span style={{ color: '#e11d2e', fontSize: '18px', fontWeight: 900 }}>+</span>
               <span style={{ fontSize: '18px', color: '#cbd5e1', fontWeight: 600 }}>
-                Free Diagnostics
+                Singanallur, Coimbatore
               </span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ color: '#22c55e', fontSize: '18px', fontWeight: 900 }}>+</span>
+              <span style={{ color: '#e11d2e', fontSize: '18px', fontWeight: 900 }}>+</span>
               <span style={{ fontSize: '18px', color: '#cbd5e1', fontWeight: 600 }}>
-                Up to 1-Year Warranty
+                +91 90422 55557
               </span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ color: '#eab308', fontSize: '18px', fontWeight: 900 }}>*</span>
+              <span style={{ color: '#e11d2e', fontSize: '18px', fontWeight: 900 }}>*</span>
               <span style={{ fontSize: '18px', color: '#cbd5e1', fontWeight: 600 }}>
-                4.7/5 (4,370+ Reviews)
+                4.7/5 (4,597 Reviews)
               </span>
             </div>
           </div>
@@ -158,7 +148,7 @@ export default function OpenGraphImage() {
             style={{
               fontSize: '22px',
               fontWeight: 800,
-              color: '#38bdf8',
+              color: '#ff4d5e',
             }}
           >
             Tel: +91 90422 55557

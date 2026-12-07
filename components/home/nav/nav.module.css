@@ -1,0 +1,19 @@
+.bar { --red: #e11d2e; position: sticky; top: 0; z-index: 50; background: #17181a; color: #f4f4f5; font-family: var(--h-font), system-ui, sans-serif; transition: transform .45s cubic-bezier(.22,1,.36,1); }
+.bar[data-hidden='true'] { transform: translateY(-100%); }
+.inner { max-width: 1240px; margin: 0 auto; height: 64px; padding: 0 clamp(16px, 4vw, 48px); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.left, .rlinks { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.left a, .rlinks a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 15px; font-weight: 500; color: rgba(244,244,245,.7); transition: color .2s; }
+.left a:hover, .rlinks a:hover { color: #fff; }
+.logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; font-size: 17px; letter-spacing: -0.01em; justify-self: center; }
+.mark { width: 40px; height: 40px; object-fit: contain; }
+.right { display: flex; align-items: center; justify-content: flex-end; gap: 8px; }
+.call { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: var(--red); color: #fff; font-weight: 600; font-size: 15px; transition: background .2s, transform .2s; }
+.call:hover { background: #f23042; transform: translateY(-1px); } .call:active { transform: scale(.97); }
+.burger { display: none; width: 44px; height: 44px; border: 0; background: transparent; color: #fff; cursor: pointer; place-items: center; justify-self: end; }
+.panel { background: #17181a; padding: 8px clamp(16px, 4vw, 48px) 20px; display: flex; flex-direction: column; border-top: 1px solid rgba(255,255,255,.1); }
+.panel[hidden] { display: none; }
+.panel a { display: flex; align-items: center; min-height: 52px; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,.1); }
+.panelCall { gap: 8px; margin-top: 12px; justify-content: center; border: 0 !important; border-radius: 999px; background: var(--red); font-weight: 600 !important; }
+@media (max-width: 900px) { .inner { grid-template-columns: 1fr auto; } .left, .right { display: none; } .logo { justify-self: start; } .burger { display: grid; } }
+@media (min-width: 901px) { .panel { display: none; } }
+@media (prefers-reduced-motion: reduce) { .bar { transition: none; } }

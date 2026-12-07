@@ -1,0 +1,5 @@
+.root { position: relative; z-index: 3; height: 100svh; overflow: hidden; display: grid; place-items: center;
+  background-color: #b61320; background-image: radial-gradient(rgba(255,255,255,.2) 1px, transparent 1px); background-size: 24px 24px; }
+.zoom { will-change: transform; }
+.layer { position: absolute; left: 50%; top: 50%; overflow: hidden; pointer-events: none; z-index: 1; font-size: 16px; line-height: 1.5; text-align: left; }
+@media (prefers-reduced-motion: reduce) { .root { display: none; } }

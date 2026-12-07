@@ -1,0 +1,24 @@
+.root { --ink: #fff; --soft: rgba(255,255,255,.72); --line: rgba(255,255,255,.28);
+  scroll-margin-top: 0; position: relative; z-index: 2;
+  /* Starts on the exact red the hero's zoomed phone screen ends on, then deepens slightly down the page */
+  background-color: #d3192a;
+  background-image: radial-gradient(rgba(255,255,255,.2) 1px, transparent 1.3px), linear-gradient(180deg, #d3192a 0%, #b61320 100%);
+  background-size: 20px 20px, 100% 100%;
+  color: var(--ink); font-family: var(--h-font), system-ui, sans-serif; padding: clamp(40px, 7vh, 80px) 0 clamp(64px, 10vh, 112px); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px); }
+.head { text-align: center; margin-bottom: clamp(24px, 4vh, 40px); }
+.h2 { margin: 0; font-weight: 600; font-size: clamp(36px, 4.8vw, 62px); line-height: 1.02; letter-spacing: -0.035em; }
+.lead { margin: 14px 0 0; font-size: 18px; color: var(--soft); }
+.marquee { position: relative; overflow: hidden; padding: 14px 0; margin-bottom: clamp(28px, 5vh, 48px); background: #fff; width: 100vw; margin-left: calc(50% - 50vw); }
+.track { display: flex; width: max-content; gap: clamp(36px, 5vw, 64px); margin: 0; padding: 0; list-style: none; }
+.track li { display: inline-flex; align-items: center; gap: 14px; min-height: 64px; color: #17181a; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
+.ledger { margin: 0; padding: 8px clamp(16px, 3vw, 32px); list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 6vw, 80px); background: rgba(255,255,255,.08); border: 1px solid var(--line); border-radius: 20px; }
+.row { display: flex; align-items: baseline; gap: 14px; min-height: 56px; padding: 16px 0 14px; border-bottom: 1px solid var(--line); transition: padding .3s cubic-bezier(.22,1,.36,1); }
+.row:hover { padding-left: 8px; }
+.code { width: 24px; font-size: 13px; color: var(--soft); font-variant-numeric: tabular-nums; }
+.name { font-size: 20px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; }
+.price { margin-left: auto; text-align: right; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.price span { display: block; white-space: nowrap; }
+@media (max-width: 760px) { .ledger { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: no-preference) { .track { animation: drift 38s linear infinite; } .marquee:hover .track { animation-play-state: paused; }
+  @keyframes drift { to { transform: translateX(-25%); } } }

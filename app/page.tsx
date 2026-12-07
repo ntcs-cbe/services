@@ -1,24 +1,11 @@
-import React from 'react';
-import HeroSection from '@/components/HeroSection';
-import WhyUsSection from '@/components/WhyUsSection';
-import MobileServiceSection from '@/components/MobileServiceSection';
-import LaptopServiceSection from '@/components/LaptopServiceSection';
-import TestimonialsSection from '@/components/TestimonialsSection';
-import LocalFAQSection from '@/components/LocalFAQSection';
-import MapSection from '@/components/MapSection';
-import Footer from '@/components/Footer';
+import Home from '@/components/home/Bento';
+import { faqJsonLd } from '@/lib/structured-data';
 
 export default function HomePage() {
   return (
     <>
-      <HeroSection />
-      <WhyUsSection />
-      <MobileServiceSection />
-      <LaptopServiceSection />
-      <TestimonialsSection />
-      <LocalFAQSection />
-      <MapSection />
-      <Footer />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, '\u003c') }} />
+      <Home />
     </>
   );
 }

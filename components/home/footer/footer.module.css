@@ -1,0 +1,24 @@
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+.a address { font-style: normal; line-height: 1.55; }
+.a a { color: inherit; text-decoration: none; }
+.red, .white { display: inline-flex; align-items: center; gap: 8px; padding: 14px 22px; border-radius: 99px; font-size: 15px; font-weight: 600; transition: transform .2s, background .2s, color .2s; }
+.red { background: #e11d2e; color: #fff !important; } .red:hover { background: #c4111f; transform: translateY(-2px); }
+.white { background: #fff; color: #a8101c !important; } .white:hover { transform: translateY(-2px); }
+.legal { margin: 0; font-size: 13px; color: #8a8c94; }
+@media (prefers-reduced-motion: reduce) { .aWord span { transform: none !important; transition: none !important; } }
+
+/* A */
+.a { position: relative; z-index: 2; font-family: var(--h-font), system-ui, sans-serif; color: #fff; background-color: #000; background-image: radial-gradient(rgba(255,255,255,.14) 1px, transparent 1px), radial-gradient(70% 60% at 50% 100%, rgba(225,29,46,.22), transparent 70%); background-size: 22px 22px, auto; padding: 90px 0 24px; overflow: hidden; }
+.aTop { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+.mark { width: 72px; height: 72px; object-fit: contain; }
+.aLead { margin: 0 auto 0 0; font-size: clamp(24px, 2.8vw, 36px); font-weight: 600; letter-spacing: -0.03em; max-width: 520px; line-height: 1.15; }
+.aRow { display: flex; justify-content: space-between; align-items: end; gap: 32px; flex-wrap: wrap; margin-top: 56px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,.18); }
+.aLinks { list-style: none; margin: 0; padding: 0; display: flex; gap: 28px; font-weight: 500; }
+.aLinks a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1.5px no-repeat; transition: background-size .3s; padding-bottom: 3px; } .aLinks a:hover { background-size: 100% 1.5px; }
+.aRow address { color: #a3a5ad; max-width: 360px; font-size: 15px; }
+.aWord { margin: 24px 0 0; overflow: hidden; line-height: 1.02; }
+.aWord span { display: block; padding-bottom: .14em; font-size: clamp(40px, 10.6vw, 168px); font-weight: 600; letter-spacing: -0.06em; color: #fff; white-space: nowrap; transform: translateY(105%); transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+:global(.in) .aWord span { transform: none; }
+
+
+@media (max-width: 900px) { .aWord span { font-size: 11.6vw; } }
